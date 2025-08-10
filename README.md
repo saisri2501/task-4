@@ -47,7 +47,7 @@ This project converts a static, desktop-only webpage into a **mobile-friendly** 
 }
 
 **How to Run**
-1. Clone the repo or download the files.
+1. Clone the repo https://github.com/saisri2501/task-4.git or download the files.
 2. Open basic.html in your browser.
 3. Use Chrome DevTools to toggle device toolbar (Ctrl + Shift + M).
 4. Test the layout on various screen sizes.
